@@ -1,0 +1,134 @@
+/* Configurações Gerais - Tema Gamer Escuro */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f0c1b;
+    color: #e0dcf0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.game-container {
+    background-color: #1a1528;
+    width: 100%;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(138, 43, 226, 0.3);
+    border: 2px solid #4a154b;
+}
+
+h1 {
+    text-align: center;
+    color: #00ffcc;
+    text-shadow: 0 0 8px rgba(0, 255, 204, 0.5);
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+/* Área de Inputs */
+.input-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 12px;
+    background-color: #251f38;
+    border: 2px solid #4a3f70;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #00ffcc;
+}
+
+button {
+    padding: 12px 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+#btn-adicionar {
+    background-color: #00ffcc;
+    color: #0f0c1b;
+}
+
+#btn-adicionar:hover {
+    background-color: #00ccff;
+    box-shadow: 0 0 10px rgba(0, 204, 255, 0.6);
+}
+
+/* Estilização da Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+th {
+    background-color: #2b2244;
+    color: #ff007f;
+    border-bottom: 2px solid #ff007f;
+    font-size: 16px;
+}
+
+tr {
+    border-bottom: 1px solid #2b2244;
+    transition: background-color 0.3s;
+}
+
+tr:hover {
+    background-color: #221a35;
+}
+
+.coluna-acoes {
+    text-align: center;
+    width: 160px;
+}
+
+/* Botões de Ação dentro da Tabela */
+.btn-concluir {
+    background-color: #10b981;
+    color: white;
+    margin-right: 5px;
+    padding: 6px 10px;
+}
+
+.btn-concluir:hover {
+    background-color: #059669;
+}
+
+.btn-remover {
+    background-color: #ef4444;
+    color: white;
+    padding: 6px 10px;
+}
+
+.btn-remover:hover {
+    background-color: #dc2626;
+}
+
+/* Efeito do Desafio Extra: Missão Concluída */
+.missao-concluida {
+    text-decoration: line-through;
+    color: #6b7280;
+    background-color: rgba(16, 185, 129, 0.1) !important;
+}
